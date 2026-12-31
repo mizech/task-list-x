@@ -11,3 +11,6 @@ data object Active: NavKey
 
 @Serializable
 data object Trash: NavKey
+
+@Serializable
+data object ListDetails: NavKey
