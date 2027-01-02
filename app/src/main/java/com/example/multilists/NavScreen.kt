@@ -21,6 +21,8 @@ import androidx.compose.ui.unit.sp
 import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.ui.NavDisplay
+import com.example.multilists.screens.ListDetailsScreen
+import com.example.multilists.screens.ListsScreen
 
 // https://www.youtube.com/watch?v=AgGE3q9ZtrA&t=11s
 @Composable // mainVM: MainViewModel = koinViewModel()
@@ -74,7 +76,7 @@ fun MainScreen() {
                 Column(verticalArrangement = Arrangement.Center,
                     horizontalAlignment = Alignment.CenterHorizontally,
                     modifier = Modifier.fillMaxSize().padding(innerPadding)) {
-                    Text("The Single-List Details-Screen!", fontSize = 24.sp)
+                    ListDetailsScreen(navBackStack = navBackStack)
                 }
             }
         })

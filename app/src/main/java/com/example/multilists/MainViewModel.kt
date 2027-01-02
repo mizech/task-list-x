@@ -13,6 +13,7 @@ import kotlin.collections.mutableListOf
 
 class MainViewModel(val context: Context): ViewModel() {
     private val appDB = DatabaseInstance.getAppDatabase(context)
+    private var lidActiveList: Int? = 0
 
     private val _lists
         = MutableStateFlow<List<SingleList>>(emptyList())
@@ -35,3 +36,4 @@ class MainViewModel(val context: Context): ViewModel() {
         }
     }
 }
+
